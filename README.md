@@ -254,7 +254,8 @@ python scripts/train_baseline_v6.py
 | Zenodo | https://doi.org/10.5281/zenodo.21154423 | Citable DOI, paper and data |
 | OSF Project | https://osf.io/7szak | Research project registry |
 | OSF Preregistration | https://doi.org/10.17605/OSF.IO/SXGC6 | Pre-registered study protocol |
-| Website | https://moroccan-nlp.netlify.app | Live documentation and dashboard |
+| Website (primary) | https://gitdeeper13.github.io/moroccan_nlp/ | GitHub Pages (primary) |
+| Website (backup) | https://moroccan-nlp.netlify.app/ | Netlify (backup) |
 | ORCID | https://orcid.org/0009-0003-8903-0029 | Researcher identity |
 | Internet Archive | https://archive.org/details/osf-registrations-moroccan-nlp | Permanent archival copy |
 
@@ -262,10 +263,14 @@ python scripts/train_baseline_v6.py
 
 | Page | URL |
 |------|-----|
-| Homepage | https://moroccan-nlp.netlify.app |
-| Documentation | https://moroccan-nlp.netlify.app/documentation |
-| Dashboard | https://moroccan-nlp.netlify.app/dashboard |
-| Reports | https://moroccan-nlp.netlify.app/reports |
+| Homepage (primary) | https://gitdeeper13.github.io/moroccan_nlp/ |
+| Homepage (backup) | https://moroccan-nlp.netlify.app/ |
+| Documentation (primary) | https://gitdeeper13.github.io/moroccan_nlp/documentation |
+| Documentation (backup) | https://moroccan-nlp.netlify.app/documentation |
+| Dashboard (primary) | https://gitdeeper13.github.io/moroccan_nlp/dashboard |
+| Dashboard (backup) | https://moroccan-nlp.netlify.app/dashboard |
+| Reports (primary) | https://gitdeeper13.github.io/moroccan_nlp/reports |
+| Reports (backup) | https://moroccan-nlp.netlify.app/reports |
 
 ## 🔄 Clone and Download
 
